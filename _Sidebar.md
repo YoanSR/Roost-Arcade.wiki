@@ -1,4 +1,4 @@
-<img width="400" height="340" alt="logoplaceholder" src="https://github.com/user-attachments/assets/6d789dcd-582d-4125-889b-cab6f6c82fa1" />
+<img width="400" height="200" alt="logoplaceholder" src="https://github.com/user-attachments/assets/6d789dcd-582d-4125-889b-cab6f6c82fa1" />
 
 ## [Home](https://github.com/YoanSR/GDD-Galaga/wiki)
 
